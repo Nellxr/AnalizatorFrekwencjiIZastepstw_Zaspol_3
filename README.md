@@ -1,0 +1,1 @@
+# AnalizatorFrekwencjiIZastepstw_Zaspol_3
