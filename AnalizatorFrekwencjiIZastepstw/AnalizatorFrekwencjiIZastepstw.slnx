@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="AnalizatorFrekwencjiIZastepstw.Core/AnalizatorFrekwencjiIZastepstw.Core.csproj" Id="2dd8e9c1-2def-484a-81f5-f35d481f6e9a" />
+  <Project Path="AnalizatorFrekwencjiIZastepstw.Forms/AnalizatorFrekwencjiIZastepstw.WinForms.csproj" Id="97a3a258-8fb5-459c-a090-2e84e721cf15" />
+  <Project Path="AnalizatorFrekwencjiIZastepstw.Tests/AnalizatorFrekwencjiIZastepstw.Tests.csproj" Id="75db513e-9f84-4d0d-ba70-c0844425c7b0" />
+</Solution>
